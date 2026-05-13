@@ -14,7 +14,6 @@ The analysis recreates visualizations from GSE5325 expression data and demonstra
 - Projection of samples onto PC1
 - ER-positive vs ER-negative classification
 
----
 
 ## Technologies Used
 
@@ -141,6 +140,6 @@ The script generates:
 
 # Author
 
-Saket Choudhary
+Saket kumar
 
 GitHub: https://github.com/saketchoudhary2147-hue
